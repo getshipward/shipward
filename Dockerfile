@@ -5,7 +5,7 @@
 #   docker build -t shipward-snapshot . && docker run --rm -e SNAPSHOT_SIGNING_KEY=... -v "$PWD/out:/out" shipward-snapshot -out /out
 #
 # Images are pinned by digest; Renovate (.github/renovate.json5) proposes updates.
-FROM golang:1.27.5-trixie@sha256:523e75d7317f946a01ec5c2be132f9b54a7440a23c82cc1c05410652921e8001 AS build
+FROM golang:1.27.5-trixie@sha256:9e90ede802d84ae4c908cea5ebd9751386bd5c925d94e51c45b38844341e4e50 AS build
 WORKDIR /src
 ENV CGO_ENABLED=0 GOTOOLCHAIN=local
 COPY go.mod go.sum ./
